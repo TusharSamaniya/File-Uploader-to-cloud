@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azure Blob Storage App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="upload-section">
+            <h1>Upload File</h1>
+            <div class="file-input-wrapper">
+                <label for="fileInput" class="file-input-label">Choose File</label>
+                <input type="file" id="fileInput">
+                <span class="file-name" id="fileName">No file chosen</span>
+            </div>
+            <button onclick="uploadFile()">Upload</button>
+        </div>
+
+        <div class="download-section">
+            <h2>Download/Delete files</h2>
+            <div id="fileList"></div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
